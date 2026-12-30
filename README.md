@@ -10,7 +10,6 @@ Estudo Análise e Desenvolvimento de Sistemas e aprendo construindo projetos web
 
 | Projeto | O que é | Link |
 | :-- | :-- | :-- |
-| **AgroIntegra** | Demo de um sistema de assistência técnica rural, com mapas e demarcação de propriedades | [Código](https://github.com/Bl4cK667/AgroIntegra) |
 | **Totem Digital** | Guia turístico de Canaã dos Carajás para tela de toque, em 3 idiomas | [Site](https://totem-canaa.vercel.app) · [Código](https://github.com/Bl4cK667/Totem) |
 | **DataLab** | Jogo de datacenter feito em equipe | [Site](https://www.datalab.app.br) |
 
