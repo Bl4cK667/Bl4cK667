@@ -21,7 +21,7 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,mo
 <text x="86" y="138" class="d">Aluno de Análise e Desenvolvimento de Sistemas</text>
 <text x="30" y="198" class="o">&gt;</text>
 <text x="52" y="198" clip-path="url(#k)">/projetos</text>
-<g class="r" style="animation-delay:2.1s"><text x="30" y="230" class="g">●</text><text x="52" y="230">3 projetos encontrados</text></g>
-<g class="r" style="animation-delay:2.6s"><text x="52" y="258" class="d">└ AgroIntegra · Totem Digital · DataLab</text></g>
+<g class="r" style="animation-delay:2.1s"><text x="30" y="230" class="g">●</text><text x="52" y="230">2 projetos encontrados</text></g>
+<g class="r" style="animation-delay:2.6s"><text x="52" y="258" class="d">└ Totem Digital · DataLab</text></g>
 <g class="r" style="animation-delay:3.1s"><text x="30" y="300" class="o">&gt;</text><rect class="c" x="52" y="285" width="10" height="19" fill="#e08a63"/></g>
 </svg>
